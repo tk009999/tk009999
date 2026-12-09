@@ -23,9 +23,10 @@ Llevo las ideas del concepto al producto y conecto los sistemas digitales con el
 
 ## En marcha
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🤖 AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Pasarela y planificador de agentes de IA para intranet, en Go: contratos de operación, puertas de aprobación, Modbus</sub></li>
@@ -33,7 +34,7 @@ Llevo las ideas del concepto al producto y conecto los sistemas digitales con el
 <li><b>Herramientas Discord</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Pequeñas herramientas tipo bot de avisos y automatización</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🦿 Robótica & hardware</h3>
 <ul>
 <li><b>Cuadrúpedo rueda-pata</b> <img src="https://img.shields.io/badge/En%20dise%C3%B1o-bb9af7?style=flat-square" alt="En diseño"/><br/><sub>Plataforma rueda-pata basada en motores CyberGear</sub></li>
@@ -43,13 +44,13 @@ Llevo las ideas del concepto al producto y conecto los sistemas digitales con el
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🏭 Integración industrial</h3>
 <ul>
 <li><b>Almacén de elevación vertical</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Todo el software: PLC, gateway, HMI en planta y back office en la nube</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🎮 Juegos & educación</h3>
 <ul>
 <li><b>Desarrollo con Unity</b><br/><sub>Más de 10 años creando juegos, incluido un MMORPG móvil</sub></li>
@@ -61,6 +62,7 @@ Llevo las ideas del concepto al producto y conecto los sistemas digitales con el
 </td>
 </tr>
 </table>
+</div>
 
 ## Stack técnico
 

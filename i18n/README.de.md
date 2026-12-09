@@ -23,9 +23,10 @@ Ich bringe Ideen vom Konzept bis zum Produkt und verbinde digitale Systeme mit d
 
 ## Aktuell
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🤖 AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>Intranet-Gateway und Scheduler für KI-Agenten in Go: Operationsverträge, Freigabeschranken, Modbus</sub></li>
@@ -33,7 +34,7 @@ Ich bringe Ideen vom Konzept bis zum Produkt und verbinde digitale Systeme mit d
 <li><b>Discord-Tools</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>Kleine Bot-Tools für Benachrichtigung und Automatisierung</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🦿 Robotik & Hardware</h3>
 <ul>
 <li><b>Rad-Bein-Vierbeiner</b> <img src="https://img.shields.io/badge/In%20Konstruktion-bb9af7?style=flat-square" alt="In Konstruktion"/><br/><sub>Rad-Bein-Roboterplattform mit CyberGear-Motoren</sub></li>
@@ -43,13 +44,13 @@ Ich bringe Ideen vom Konzept bis zum Produkt und verbinde digitale Systeme mit d
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🏭 Industrielle Integration</h3>
 <ul>
 <li><b>Vertikal-Liftlager</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>Der komplette Software-Stack: SPS, Gateway, Vor-Ort-HMI und Cloud-Backoffice</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🎮 Spiele & Bildung</h3>
 <ul>
 <li><b>Unity-Spieleentwicklung</b><br/><sub>Über 10 Jahre Spieleentwicklung, darunter ein Mobile-MMORPG</sub></li>
@@ -61,6 +62,7 @@ Ich bringe Ideen vom Konzept bis zum Produkt und verbinde digitale Systeme mit d
 </td>
 </tr>
 </table>
+</div>
 
 ## Tech-Stack
 

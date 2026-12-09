@@ -23,9 +23,10 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 
 ## En ce moment
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🤖 AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Passerelle et ordonnanceur d'agents IA pour intranet, en Go : contrats d'opération, validations, Modbus</sub></li>
@@ -33,7 +34,7 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 <li><b>Outils Discord</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Petits outils de notification et d'automatisation façon bot</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🦿 Robotique & matériel</h3>
 <ul>
 <li><b>Quadrupède roues-pattes</b> <img src="https://img.shields.io/badge/En%20conception-bb9af7?style=flat-square" alt="En conception"/><br/><sub>Plateforme roues-pattes basée sur des moteurs CyberGear</sub></li>
@@ -43,13 +44,13 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🏭 Intégration industrielle</h3>
 <ul>
 <li><b>Stockage à levée verticale</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Toute la pile logicielle : PLC, passerelle, IHM sur site et back-office cloud</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🎮 Jeux & éducation</h3>
 <ul>
 <li><b>Développement Unity</b><br/><sub>Plus de 10 ans de jeux, dont un MMORPG mobile</sub></li>
@@ -61,6 +62,7 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 </td>
 </tr>
 </table>
+</div>
 
 ## Stack technique
 

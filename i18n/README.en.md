@@ -23,9 +23,10 @@ I take ideas from concept to product and connect digital systems to the physical
 
 ## Now building
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🤖 AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/In%20development-e0af68?style=flat-square" alt="In development"/><br/><sub>An intranet AI agent gateway & scheduler in Go: operation contracts, approval gates, Modbus</sub></li>
@@ -33,7 +34,7 @@ I take ideas from concept to product and connect digital systems to the physical
 <li><b>Discord tools</b> <img src="https://img.shields.io/badge/In%20development-e0af68?style=flat-square" alt="In development"/><br/><sub>Small bot-style notification and automation tools</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🦿 Robotics & Hardware</h3>
 <ul>
 <li><b>Wheel-legged quadruped</b> <img src="https://img.shields.io/badge/In%20design-bb9af7?style=flat-square" alt="In design"/><br/><sub>A wheel-legged robot platform built on CyberGear motors</sub></li>
@@ -43,13 +44,13 @@ I take ideas from concept to product and connect digital systems to the physical
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🏭 Industrial Integration</h3>
 <ul>
 <li><b>Vertical lift storage</b> <img src="https://img.shields.io/badge/In%20development-e0af68?style=flat-square" alt="In development"/><br/><sub>The full software stack: PLC, gateway, on-site HMI and cloud back office</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
+<td width="400" valign="top" align="left">
 <h3>🎮 Games & Education</h3>
 <ul>
 <li><b>Unity game development</b><br/><sub>10+ years of game development, including a mobile MMORPG</sub></li>
@@ -61,6 +62,7 @@ I take ideas from concept to product and connect digital systems to the physical
 </td>
 </tr>
 </table>
+</div>
 
 ## Tech stack
 
