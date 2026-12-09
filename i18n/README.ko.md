@@ -86,7 +86,7 @@ AI 에이전트 도입, 하드웨어·소프트웨어 통합, 산업 현장 시�
 
 <p>
   <a href="https://github.com/tk009999"><img src="https://img.shields.io/badge/GitHub-tk009999-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://linkedin.com/in/tk009999"><img src="https://img.shields.io/badge/LinkedIn-tk009999-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/tk2049/"><img src="https://img.shields.io/badge/LinkedIn-TK2049-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:tk009999@gmail.com"><img src="https://img.shields.io/badge/Email-tk009999%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
