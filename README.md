@@ -1,4 +1,4 @@
-# 🎮 Ace | Architect of Games, Time & Future
+# 🎮 TK2049 | Architect of Games, Time & Future
 
 <p align="center">
   <a href="README.md">🇹🇼 繁體中文</a> •
@@ -20,45 +20,17 @@
 
 ---
 
-## 🛠 技術棧
+## ✨ 3D 互動展示：時間 × AI × XR
 
-### 💻 程式語言
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
-  <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
+  <a href="https://tk009999.github.io/tk009999/">
+    <img src="docs/preview.png" width="760" alt="3D 互動展示：時間 × AI × XR"/>
+  </a>
 </p>
 
-### 📱 移動開發
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS"/>
-  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/XR-FF6B6B?style=flat-square&logo=oculus&logoColor=white" alt="XR"/>
-</p>
-
-### 🌐 Web 開發
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-</p>
-
-### 🔧 嵌入式與工業自動化
-<p align="center">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/Modbus-FF6B35?style=flat-square&logo=modbus&logoColor=white" alt="Modbus"/>
-</p>
-
-### 🗄️ 資料庫
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/NoSQL-E34F26?style=flat-square&logo=apache&logoColor=white" alt="NoSQL"/>
+  <a href="https://tk009999.github.io/tk009999/"><b>▶ 進入 Three.js 互動展示頁</b></a><br/>
+  <sub>上萬粒子在 地球 · 沙漏 · TT 代幣環 之間變形，捲動切換段落、拖曳旋轉</sub>
 </p>
 
 ---
@@ -105,33 +77,6 @@
 
 ---
 
-## 👨‍💻 專業背景
-
-### 🚀 領導角色
-- **🏢 CEO & 技術總監** - 古蘿蔔遊戲有限公司
-- **🎯 核心專精** - 遊戲體驗設計 | AI 系統整合 | 跨平台協作架構
-- **🧑‍🏫 教育經驗** - 兒童程式教學 | 團隊 AI 工作流導入
-
-### 💼 技術領域
-- 🎮 **Unity 3D/2D** 遊戲開發
-- ⚡ **C#** 後端與前端開發
-- 🔧 **C++** 高效能系統開發
-- ☕ **Java** 企業級應用開發
-- 🐍 **Python** 數據分析與機器學習
-- 🚀 **Go** 區塊鏈與微服務架構
-- 🌐 **Node.js/TypeScript** 全端開發
-- 📱 **iOS/Swift** 原生 iOS 應用開發
-- 🤖 **Android/Java** 原生 Android 開發
-- 🍎 **Objective-C** 傳統 iOS 開發
-- 💎 **Solidity** 智能合約開發
-- 🎨 **Shader 編程** 與視覺效果
-- 🔧 **Arduino/IoT** 嵌入式系統開發
-- 📡 **Modbus 通訊協議** 工業自動化
-- 🗄️ **MongoDB/SQL/NoSQL** 資料庫設計
-- �� **XR/AR/VR** 應用開發
-
----
-
 ## 🔭 專案進度
 
 ### 🎯 進行中專案
@@ -148,6 +93,64 @@
 |------|------|------|
 | **XRBridge™ MVP** | ✅ 完成 | Meta Quest 3 協作系統 |
 | **兒童程式課程** | ✅ 完成 | Unity/C# 教學框架 |
+
+---
+
+## 👨‍💻 專業背景
+
+### 🚀 領導角色
+- **🏢 CEO & 技術總監** - 古蘿蔔遊戲有限公司
+- **🎯 核心專精** - 遊戲體驗設計 | AI 系統整合 | 跨平台協作架構
+- **🧑‍🏫 教育經驗** - 兒童程式教學 | 團隊 AI 工作流導入
+
+
+---
+
+## 🛠 技術棧
+
+### 💻 程式語言
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
+  <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
+</p>
+<p align="center"><sub>C# 前後端 ｜ C++ 高效能系統 ｜ Java 企業級應用 ｜ Python 數據分析與機器學習 ｜ Go 區塊鏈與微服務 ｜ Swift／Objective-C 原生 iOS ｜ Solidity 智能合約</sub></p>
+
+### 🎮 遊戲、XR 與行動開發
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS"/>
+  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+  <img src="https://img.shields.io/badge/XR-FF6B6B?style=flat-square&logo=oculus&logoColor=white" alt="XR"/>
+</p>
+<p align="center"><sub>Unity 3D/2D 遊戲開發 ｜ Shader 編程與視覺效果 ｜ XR/AR/VR 應用開發 ｜ iOS/Swift、Android/Java 原生 App</sub></p>
+
+### 🌐 Web 開發
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+</p>
+<p align="center"><sub>Node.js／TypeScript 全端開發</sub></p>
+
+### 🔧 嵌入式與工業自動化
+<p align="center">
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/Modbus-FF6B35?style=flat-square&logo=modbus&logoColor=white" alt="Modbus"/>
+</p>
+<p align="center"><sub>Arduino／IoT 嵌入式系統 ｜ Modbus 通訊協議・工業自動化</sub></p>
+
+### 🗄️ 資料庫
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/NoSQL-E34F26?style=flat-square&logo=apache&logoColor=white" alt="NoSQL"/>
+</p>
+<p align="center"><sub>MongoDB／SQL／NoSQL 資料庫設計</sub></p>
 
 ---
 
@@ -178,7 +181,7 @@
 </p>
 
 <p align="center">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=tk009999&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=tk009999&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
