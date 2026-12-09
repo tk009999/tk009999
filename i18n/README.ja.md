@@ -27,7 +27,8 @@ Unity 開発歴 10 年以上。バックエンド、HMI、PLC、組み込み、�
 <table align="center">
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🤖 AI Agent</h3>
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi（伏羲）</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>Go で書いた社内向け AI エージェントのゲートウェイ兼スケジューラ。操作契約・承認ゲート・Modbus 対応</sub></li>
 <li><b>霊閣</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>MCP で AI エージェントを呼び出し、ツールをつなぐプラットフォーム</sub></li>
@@ -35,7 +36,8 @@ Unity 開発歴 10 年以上。バックエンド、HMI、PLC、組み込み、�
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🦿 ロボット & ハードウェア</h3>
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>ロボット & ハードウェア</h3>
 <ul>
 <li><b>車輪脚型四足ロボット</b> <img src="https://img.shields.io/badge/%E8%A8%AD%E8%A8%88%E4%B8%AD-bb9af7?style=flat-square" alt="設計中"/><br/><sub>CyberGear モーターを使った車輪脚プラットフォーム</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>コード（TypeScript）で基板を設計</sub></li>
@@ -45,13 +47,15 @@ Unity 開発歴 10 年以上。バックエンド、HMI、PLC、組み込み、�
 </tr>
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🏭 産業システム統合</h3>
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>産業システム統合</h3>
 <ul>
 <li><b>垂直昇降式自動倉庫</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>PLC・ゲートウェイ・現場 HMI からクラウドのバックオフィスまでのソフトウェア一式</sub></li>
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🎮 ゲーム & 教育</h3>
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>ゲーム & 教育</h3>
 <ul>
 <li><b>Unity ゲーム開発</b><br/><sub>モバイル MMORPG を含む 10 年以上のゲーム開発</sub></li>
 <li><b>ShapeMath</b> <img src="https://img.shields.io/badge/%E5%85%AC%E9%96%8B%E4%B8%AD-9ece6a?style=flat-square" alt="公開中"/><br/><sub>子ども向け算数アプリ（Google Play）</sub></li>

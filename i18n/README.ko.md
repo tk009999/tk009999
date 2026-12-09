@@ -27,7 +27,8 @@
 <table align="center">
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🤖 AI Agent</h3>
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi(伏羲)</b> <img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%20%EC%A4%91-e0af68?style=flat-square" alt="개발 중"/><br/><sub>Go로 작성한 사내망 AI 에이전트 게이트웨이 및 스케줄러: 작업 계약, 승인 게이트, Modbus</sub></li>
 <li><b>링거(靈閣)</b> <img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%20%EC%A4%91-e0af68?style=flat-square" alt="개발 중"/><br/><sub>MCP로 AI 에이전트를 호출하고 도구를 연결하는 플랫폼</sub></li>
@@ -35,7 +36,8 @@
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🦿 로봇 & 하드웨어</h3>
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>로봇 & 하드웨어</h3>
 <ul>
 <li><b>바퀴-다리 사족 로봇</b> <img src="https://img.shields.io/badge/%EC%84%A4%EA%B3%84%20%EC%A4%91-bb9af7?style=flat-square" alt="설계 중"/><br/><sub>CyberGear 모터 기반의 바퀴-다리 플랫폼</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%20%EC%A4%91-e0af68?style=flat-square" alt="개발 중"/><br/><sub>코드(TypeScript)로 회로 기판 설계</sub></li>
@@ -45,13 +47,15 @@
 </tr>
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🏭 산업 통합</h3>
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>산업 통합</h3>
 <ul>
 <li><b>수직 승강식 자동 창고</b> <img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%20%EC%A4%91-e0af68?style=flat-square" alt="개발 중"/><br/><sub>PLC, 게이트웨이, 현장 HMI부터 클라우드 백오피스까지 전체 소프트웨어</sub></li>
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🎮 게임 & 교육</h3>
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>게임 & 교육</h3>
 <ul>
 <li><b>Unity 게임 개발</b><br/><sub>모바일 MMORPG를 포함한 10년 이상의 게임 개발</sub></li>
 <li><b>ShapeMath</b> <img src="https://img.shields.io/badge/%EC%B6%9C%EC%8B%9C%EB%90%A8-9ece6a?style=flat-square" alt="출시됨"/><br/><sub>어린이 수학 앱(Google Play)</sub></li>

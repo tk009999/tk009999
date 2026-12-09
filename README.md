@@ -27,7 +27,8 @@ Unity 開發十年以上，一路延伸到後端、HMI、PLC、嵌入式與工�
 <table align="center">
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🤖 AI Agent</h3>
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi 伏羲</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BC%E4%B8%AD-e0af68?style=flat-square" alt="開發中"/><br/><sub>用 Go 寫的企業內網 AI Agent 閘道與排程：操作契約、核准閘門、Modbus 串接</sub></li>
 <li><b>靈閣</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BC%E4%B8%AD-e0af68?style=flat-square" alt="開發中"/><br/><sub>MCP 智靈召喚平台，把工具與服務接給 AI 使用</sub></li>
@@ -35,7 +36,8 @@ Unity 開發十年以上，一路延伸到後端、HMI、PLC、嵌入式與工�
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🦿 機器人與硬體</h3>
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>機器人與硬體</h3>
 <ul>
 <li><b>輪足四足機器人</b> <img src="https://img.shields.io/badge/%E8%A8%AD%E8%A8%88%E4%B8%AD-bb9af7?style=flat-square" alt="設計中"/><br/><sub>以 CyberGear 馬達為核心的輪足平台</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BC%E4%B8%AD-e0af68?style=flat-square" alt="開發中"/><br/><sub>用程式碼（TypeScript）畫電路板</sub></li>
@@ -45,13 +47,15 @@ Unity 開發十年以上，一路延伸到後端、HMI、PLC、嵌入式與工�
 </tr>
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🏭 工業整合</h3>
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>工業整合</h3>
 <ul>
 <li><b>垂直升降倉儲機台</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BC%E4%B8%AD-e0af68?style=flat-square" alt="開發中"/><br/><sub>整套軟體：PLC、Gateway、現場 HMI 到雲端後勤</sub></li>
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🎮 遊戲與教育</h3>
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>遊戲與教育</h3>
 <ul>
 <li><b>Unity 遊戲開發</b><br/><sub>十年以上的遊戲開發，包含手機 MMORPG</sub></li>
 <li><b>ShapeMath 形數樂園</b> <img src="https://img.shields.io/badge/%E5%B7%B2%E4%B8%8A%E6%9E%B6-9ece6a?style=flat-square" alt="已上架"/><br/><sub>兒童數學 App（Google Play）</sub></li>

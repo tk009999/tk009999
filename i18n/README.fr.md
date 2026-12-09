@@ -27,7 +27,8 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 <table align="center">
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🤖 AI Agent</h3>
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Passerelle et ordonnanceur d'agents IA pour intranet, en Go : contrats d'opération, validations, Modbus</sub></li>
 <li><b>Lingge</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Plateforme MCP pour invoquer des agents IA et leur brancher des outils</sub></li>
@@ -35,7 +36,8 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🦿 Robotique & matériel</h3>
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>Robotique & matériel</h3>
 <ul>
 <li><b>Quadrupède roues-pattes</b> <img src="https://img.shields.io/badge/En%20conception-bb9af7?style=flat-square" alt="En conception"/><br/><sub>Plateforme roues-pattes basée sur des moteurs CyberGear</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Concevoir des circuits imprimés en code (TypeScript)</sub></li>
@@ -45,13 +47,15 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 </tr>
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🏭 Intégration industrielle</h3>
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>Intégration industrielle</h3>
 <ul>
 <li><b>Stockage à levée verticale</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Toute la pile logicielle : PLC, passerelle, IHM sur site et back-office cloud</sub></li>
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🎮 Jeux & éducation</h3>
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>Jeux & éducation</h3>
 <ul>
 <li><b>Développement Unity</b><br/><sub>Plus de 10 ans de jeux, dont un MMORPG mobile</sub></li>
 <li><b>ShapeMath</b> <img src="https://img.shields.io/badge/Sur%20Google%20Play-9ece6a?style=flat-square" alt="Sur Google Play"/><br/><sub>Application de maths pour enfants (Google Play)</sub></li>

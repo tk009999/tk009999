@@ -27,7 +27,8 @@ I take ideas from concept to product and connect digital systems to the physical
 <table align="center">
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🤖 AI Agent</h3>
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/In%20development-e0af68?style=flat-square" alt="In development"/><br/><sub>An intranet AI agent gateway & scheduler in Go: operation contracts, approval gates, Modbus</sub></li>
 <li><b>Lingge</b> <img src="https://img.shields.io/badge/In%20development-e0af68?style=flat-square" alt="In development"/><br/><sub>An MCP platform for summoning AI agents and wiring tools to them</sub></li>
@@ -35,7 +36,8 @@ I take ideas from concept to product and connect digital systems to the physical
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🦿 Robotics & Hardware</h3>
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>Robotics & Hardware</h3>
 <ul>
 <li><b>Wheel-legged quadruped</b> <img src="https://img.shields.io/badge/In%20design-bb9af7?style=flat-square" alt="In design"/><br/><sub>A wheel-legged robot platform built on CyberGear motors</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/In%20development-e0af68?style=flat-square" alt="In development"/><br/><sub>Designing circuit boards in code (TypeScript)</sub></li>
@@ -45,13 +47,15 @@ I take ideas from concept to product and connect digital systems to the physical
 </tr>
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🏭 Industrial Integration</h3>
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>Industrial Integration</h3>
 <ul>
 <li><b>Vertical lift storage</b> <img src="https://img.shields.io/badge/In%20development-e0af68?style=flat-square" alt="In development"/><br/><sub>The full software stack: PLC, gateway, on-site HMI and cloud back office</sub></li>
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🎮 Games & Education</h3>
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>Games & Education</h3>
 <ul>
 <li><b>Unity game development</b><br/><sub>10+ years of game development, including a mobile MMORPG</sub></li>
 <li><b>ShapeMath</b> <img src="https://img.shields.io/badge/On%20Google%20Play-9ece6a?style=flat-square" alt="On Google Play"/><br/><sub>A math app for kids (Google Play)</sub></li>

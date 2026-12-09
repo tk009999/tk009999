@@ -27,7 +27,8 @@ Llevo las ideas del concepto al producto y conecto los sistemas digitales con el
 <table align="center">
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🤖 AI Agent</h3>
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Pasarela y planificador de agentes de IA para intranet, en Go: contratos de operación, puertas de aprobación, Modbus</sub></li>
 <li><b>Lingge</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Plataforma MCP para invocar agentes de IA y conectarles herramientas</sub></li>
@@ -35,7 +36,8 @@ Llevo las ideas del concepto al producto y conecto los sistemas digitales con el
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🦿 Robótica & hardware</h3>
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>Robótica & hardware</h3>
 <ul>
 <li><b>Cuadrúpedo rueda-pata</b> <img src="https://img.shields.io/badge/En%20dise%C3%B1o-bb9af7?style=flat-square" alt="En diseño"/><br/><sub>Plataforma rueda-pata basada en motores CyberGear</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Diseñar placas de circuito con código (TypeScript)</sub></li>
@@ -45,13 +47,15 @@ Llevo las ideas del concepto al producto y conecto los sistemas digitales con el
 </tr>
 <tr>
 <td width="400" valign="top" align="left">
-<h3>🏭 Integración industrial</h3>
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>Integración industrial</h3>
 <ul>
 <li><b>Almacén de elevación vertical</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Todo el software: PLC, gateway, HMI en planta y back office en la nube</sub></li>
 </ul>
 </td>
 <td width="400" valign="top" align="left">
-<h3>🎮 Juegos & educación</h3>
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>Juegos & educación</h3>
 <ul>
 <li><b>Desarrollo con Unity</b><br/><sub>Más de 10 años creando juegos, incluido un MMORPG móvil</sub></li>
 <li><b>ShapeMath</b> <img src="https://img.shields.io/badge/En%20Google%20Play-9ece6a?style=flat-square" alt="En Google Play"/><br/><sub>App de matemáticas para niños (Google Play)</sub></li>
