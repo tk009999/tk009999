@@ -1,219 +1,99 @@
-# 🎮 TK2049 | Arquitecto del Juego, Tiempo y Futuro
+<div align="center">
+
+# TK2049
+
+**AI × Software × Physical World**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7DCFFF&center=true&vCenter=true&width=560&lines=AI+%C3%97+Software+%C3%97+Physical+World;Technical+Founder+%40+GROBOT;AI+Agents+%C2%B7+Robotics+%C2%B7+Industrial+Systems;From+Unity+to+PLC%2C+HMI+%26+Embedded" alt="AI × Software × Physical World · Technical Founder @ GROBOT · AI Agents · Robotics · Industrial Systems · From Unity to PLC, HMI & Embedded"/>
+
+<a href="https://tk009999.github.io/tk009999/"><img src="../docs/preview.png" width="760" alt="Escaparate 3D interactivo de TK2049"/></a>
+
+<a href="https://tk009999.github.io/tk009999/"><b>▶ Abrir el escaparate 3D interactivo</b></a><br/>
+<sub>Decenas de miles de partículas que se transforman: reloj de arena · red neuronal · engranajes · almacén · bloques</sub>
+
+<sub><a href="../README.md">繁體中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md"><b>Español</b></a></sub>
+
+</div>
+
+## Sobre mí
+
+**CEO / Technical Founder de GROBOT Co., Ltd.**<br/>
+Más de 10 años con Unity, ampliados a backend, HMI, PLC, sistemas embebidos e integración industrial.<br/>
+Llevo las ideas del concepto al producto y conecto los sistemas digitales con el mundo físico.
+
+## En marcha
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 AI Agent</h3>
+<ul>
+<li><b>FuXi</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Pasarela y planificador de agentes de IA para intranet, en Go: contratos de operación, puertas de aprobación, Modbus</sub></li>
+<li><b>Lingge</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Plataforma MCP para invocar agentes de IA y conectarles herramientas</sub></li>
+<li><b>Herramientas Discord</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Pequeñas herramientas tipo bot de avisos y automatización</sub></li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🦿 Robótica & hardware</h3>
+<ul>
+<li><b>Cuadrúpedo rueda-pata</b> <img src="https://img.shields.io/badge/En%20dise%C3%B1o-bb9af7?style=flat-square" alt="En diseño"/><br/><sub>Plataforma rueda-pata basada en motores CyberGear</sub></li>
+<li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Diseñar placas de circuito con código (TypeScript)</sub></li>
+<li><b>GS-Tower</b> <img src="https://img.shields.io/badge/Dise%C3%B1o%20terminado-7aa2f7?style=flat-square" alt="Diseño terminado"/><br/><sub>Caja ATX de aluminio de diseño propio</sub></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏭 Integración industrial</h3>
+<ul>
+<li><b>Almacén de elevación vertical</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Todo el software: PLC, gateway, HMI en planta y back office en la nube</sub></li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🎮 Juegos & educación</h3>
+<ul>
+<li><b>Desarrollo con Unity</b><br/><sub>Más de 10 años creando juegos, incluido un MMORPG móvil</sub></li>
+<li><b>ShapeMath</b> <img src="https://img.shields.io/badge/En%20Google%20Play-9ece6a?style=flat-square" alt="En Google Play"/><br/><sub>App de matemáticas para niños (Google Play)</sub></li>
+<li><b>Kibo Blocks</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Acompañar a alumnos de primaria en Kibo-RPC con Blockly</sub></li>
+<li><b>Laboratorio del origen de las mates</b> <img src="https://img.shields.io/badge/En%20desarrollo-e0af68?style=flat-square" alt="En desarrollo"/><br/><sub>Juegos de matemáticas en 3D con Three.js</sub></li>
+<li><b>Serie animada de ciencia</b> <img src="https://img.shields.io/badge/En%20producci%C3%B3n-e0af68?style=flat-square" alt="En producción"/><br/><sub>Una serie de animación científica para niños</sub></li>
+</ul>
+</td>
+</tr>
+</table>
+
+## Stack técnico
 
 <p align="center">
-  <a href="../README.md">🇹🇼 繁體中文</a> •
-  <a href="README.en.md">🇺🇸 English</a> •
-  <a href="README.ja.md">🇯🇵 日本語</a> •
-  <a href="README.ko.md">🇰🇷 한국어</a> •
-  <a href="README.fr.md">🇫🇷 Français</a> •
-  <a href="README.de.md">🇩🇪 Deutsch</a> •
-  <a href="README.es.md">🇪🇸 Español</a>
+  <img src="https://skillicons.dev/icons?i=cs,unity,go,ts,nodejs,py,swift,java,cpp,arduino,mongodb,redis,gcp,docker,threejs,blender&perline=8" alt="C#, Unity, Go, TypeScript, Node.js, Python, Swift, Java, C++, Arduino, MongoDB, Redis, GCP, Docker, Three.js, Blender"/><br/>
+  <sub>+ ESP32 · Modbus · PLC · HMI</sub>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=450&lines=CEO+%C3%97+CTO+%C3%97+Unity+Engineer;Systems+Designer;Building+Future+Creative+Studios;Time+Token+%26+XR+Bridge+Creator" alt="Typing SVG" />
+## Proyectos anteriores
+
+- **TTChain** — Protocolo de token experimental que usa el tiempo como unidad de valor (Cosmos SDK).
+- **XRBridge MVP** — Dibujo colaborativo en tiempo real y guía remota en Meta Quest 3 (Unity XR).
+
+## Colaboremos
+
+Adopción de agentes de IA, integración hardware–software, sistemas industriales en planta, desarrollo con Unity y enseñanza técnica: hablemos.
+
+<p>
+  <a href="https://github.com/tk009999"><img src="https://img.shields.io/badge/GitHub-tk009999-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://linkedin.com/in/tk009999"><img src="https://img.shields.io/badge/LinkedIn-tk009999-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:tk009999@gmail.com"><img src="https://img.shields.io/badge/Email-tk009999%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center">
-  <em>"Construyendo estudios creativos en la era de la IA donde la tecnología y el alma definen juntos el valor."</em>
-</p>
+<div align="center">
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tk009999/tk009999/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tk009999/tk009999/output/snake.svg"/>
+  <img alt="Animación de serpiente de contribuciones" src="https://raw.githubusercontent.com/tk009999/tk009999/output/snake.svg"/>
+</picture>
 
-## ✨ Escaparate 3D interactivo: Tiempo × IA × XR
+<img src="https://streak-stats.demolab.com?user=tk009999&theme=tokyonight&hide_border=true" alt="Estadísticas de racha de GitHub"/>
 
-<p align="center">
-  <a href="https://tk009999.github.io/tk009999/">
-    <img src="../docs/preview.png" width="760" alt="Escaparate 3D interactivo: Tiempo × IA × XR"/>
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" width="100%" alt=""/>
 
-<p align="center">
-  <a href="https://tk009999.github.io/tk009999/"><b>▶ Abrir el escaparate interactivo Three.js</b></a><br/>
-  <sub>Decenas de miles de partículas que se transforman en Tierra · Reloj de arena · Anillo de tokens TT — desplázate para cambiar de sección, arrastra para girar</sub>
-</p>
-
----
-
-## 🎯 Filosofía Central
-
-> 💡 **Creo que:** "El **tiempo** es el recurso más escaso en la era de la IA, y los verdaderos creadores no son los que compiten por trabajos, sino los que definen necesidades."
-
-Estoy construyendo un modelo creativo futurista que combina la colaboración rítmica de "**Humano × IA × Sistema**", creando un mundo donde cada contribución puede ser registrada, compartida y respetada.
-
----
-
-## 🪙 TTChain (Protocolo Time Token)
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Estado-🔨%20En%20Desarrollo-orange?style=flat-square" alt="TTChain Status"/>
-  <img src="https://img.shields.io/badge/Tech-Cosmos%20SDK-blue?style=flat-square" alt="Cosmos SDK"/>
-  <img src="https://img.shields.io/badge/Tipo-Protocolo%20de%20Valor%20Tiempo-purple?style=flat-square" alt="Time Value Protocol"/>
-</p>
-
-**Los tokens TT son un modelo de intercambio de valor basado en "tiempo de vida restante":**
-
-- ⏳ **Vinculado a la Vida**: Cada individuo solo puede poseer un número fijo de TT para toda su vida, reflejando la expectativa de vida real
-- 🧬 **Anti-Especulación**: No heredables, sin espacio de especulación, refuerza el valor de las acciones presentes
-- 🔐 **Verificación Abierta**: Basado en blockchain principal Cosmos SDK, apoyando registro de acciones y contribuciones anónimas
-- 📡 **Colaboración Humano-IA**: Apoyando registro blockchain de contribuciones de creación colaborativa humano-IA
-
----
-
-## 🧱 Sistema de Colaboración XRBridge™
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Estado-✅%20MVP%20Completado-success?style=flat-square" alt="XRBridge Status"/>
-  <img src="https://img.shields.io/badge/Plataforma-Meta%20Quest%203-ff69b4?style=flat-square" alt="Meta Quest 3"/>
-  <img src="https://img.shields.io/badge/Tech-Unity%20XR%20SDK-00599C?style=flat-square" alt="Unity XR SDK"/>
-</p>
-
-**Sistema de colaboración XR diseñado para Meta Quest 3:**
-
-- ✏️ **Colaboración Bidireccional**: Colaboración de dibujo en tiempo real a través de conexión WebSocket
-- 🧑‍🏫 **Orientación Remota**: Aprendizaje sincronizado en tiempo real en modo MR
-- 📡 **Baja Latencia**: Construido con SDK nativo Meta XR
-- 🔧 **Escalable**: Soporte futuro para verificación de colaboración TT y distribución de ingresos orientada a tareas
-
----
-
-## 🔭 Estado de Proyectos
-
-### 🎯 Proyectos en Curso
-
-| Proyecto | Estado | Descripción |
-|----------|--------|-------------|
-| **Blockchain TTChain** | 🔨 En Desarrollo | Blockchain de protocolo de valor tiempo |
-| **XRBridge™ 2.0** | 🚧 Planificado | Sistema de colaboración XR multi-usuario |
-| **Integración Flujo IA** | ✅ En Prueba | Herramientas de colaboración IA de equipo |
-
-### 🎉 Proyectos Completados
-
-| Proyecto | Estado | Descripción |
-|----------|--------|-------------|
-| **XRBridge™ MVP** | ✅ Completado | Sistema de colaboración Meta Quest 3 |
-| **Curso Programación Niños** | ✅ Completado | Framework educativo Unity/C# |
-
----
-
-## 👨‍💻 Trasfondo Profesional
-
-### 🚀 Roles de Liderazgo
-- **🏢 CEO & CTO** - Carat Games Co., Ltd.
-- **🎯 Experticia Central** - Diseño de Experiencia de Juego | Integración de Sistemas IA | Arquitectura de Colaboración Cross-Platform
-- **🧑‍🏫 Experiencia Educativa** - Programación para niños | Adopción de flujo de trabajo IA de equipo
-
-
----
-
-## 🛠 Stack Tecnológico
-
-### 💻 Lenguajes de Programación
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
-  <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
-</p>
-<p align="center"><sub>C# backend & frontend | C++ sistemas de alto rendimiento | Java aplicaciones empresariales | Python análisis de datos & machine learning | Go blockchain & microservicios | Swift / Objective-C iOS nativo | Solidity contratos inteligentes</sub></p>
-
-### 🎮 Juegos, XR y Móvil
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS"/>
-  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/XR-FF6B6B?style=flat-square&logo=oculus&logoColor=white" alt="XR"/>
-</p>
-<p align="center"><sub>Unity 3D/2D desarrollo de juegos | Programación de shaders & efectos visuales | Aplicaciones XR/AR/VR | Apps nativas iOS/Swift y Android/Java</sub></p>
-
-### 🌐 Desarrollo Web
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-</p>
-<p align="center"><sub>Node.js / TypeScript desarrollo full-stack</sub></p>
-
-### 🔧 Embebido y Automatización Industrial
-<p align="center">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/Modbus-FF6B35?style=flat-square&logo=modbus&logoColor=white" alt="Modbus"/>
-</p>
-<p align="center"><sub>Arduino / IoT sistemas embebidos | Protocolo Modbus & automatización industrial</sub></p>
-
-### 🗄️ Bases de Datos
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/NoSQL-E34F26?style=flat-square&logo=apache&logoColor=white" alt="NoSQL"/>
-</p>
-<p align="center"><sub>MongoDB / SQL / NoSQL diseño de bases de datos</sub></p>
-
----
-
-## 🤝 Búsqueda de Colaboración
-
-### 💫 Lo que puedo ofrecer
-- **🎨 Diseño de Productos** - Desarrollo completo desde concepto hasta implementación
-- **🧠 Consultoría Técnica** - Consultoría técnica Unity/XR/blockchain
-- **🚀 Arquitectura de Sistemas** - Soluciones cross-platform escalables
-- **📚 Formación Técnica** - Educación en programación y formación de equipos
-
-### 🎯 Socios Buscados
-- **🎨 Diseñadores UI/UX** - Especializados en diseño de interfaces XR
-- **⚡ Desarrolladores Blockchain** - Experiencia Cosmos SDK preferida
-- **💼 Product Managers** - Con experiencia Web3/GameFi
-- **🌍 Community Managers** - Comunidades técnicas y marketing de contenido
-
----
-
-## 📊 Estadísticas de Desarrollo
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tk009999&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tk009999&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tk009999&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 🏆 Insignias de Logros
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tk009999&theme=tokyonight&no-frame=true&column=6" alt="Trophy"/>
-</p>
-
----
-
-## 📱 Enlaces Sociales
-
-<p align="center">
-  <a href="mailto:tk009999@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/tk009999">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://linkedin.com/in/tk009999">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <em>💡 Construyendo el futuro, un commit a la vez.</em>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="wave"/>
-</p>
+</div>

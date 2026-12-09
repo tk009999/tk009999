@@ -1,219 +1,99 @@
-# 🎮 TK2049 | ゲーム・時間・未来のアーキテクト
+<div align="center">
+
+# TK2049
+
+**AI × Software × Physical World**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7DCFFF&center=true&vCenter=true&width=560&lines=AI+%C3%97+Software+%C3%97+Physical+World;Technical+Founder+%40+GROBOT;AI+Agents+%C2%B7+Robotics+%C2%B7+Industrial+Systems;From+Unity+to+PLC%2C+HMI+%26+Embedded" alt="AI × Software × Physical World · Technical Founder @ GROBOT · AI Agents · Robotics · Industrial Systems · From Unity to PLC, HMI & Embedded"/>
+
+<a href="https://tk009999.github.io/tk009999/"><img src="../docs/preview.png" width="760" alt="TK2049 3D インタラクティブ展示"/></a>
+
+<a href="https://tk009999.github.io/tk009999/"><b>▶ 3D インタラクティブ展示を開く</b></a><br/>
+<sub>数万の粒子が 砂時計 · ニューラルネット · 歯車 · 倉庫 · ブロック へと変形</sub>
+
+<sub><a href="../README.md">繁體中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md"><b>日本語</b></a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a></sub>
+
+</div>
+
+## 自己紹介
+
+**GROBOT Co., Ltd.（古蘿蔔科技）CEO／Technical Founder。**<br/>
+Unity 開発歴 10 年以上。バックエンド、HMI、PLC、組み込み、産業システム統合まで領域を広げてきました。<br/>
+コンセプトから製品まで作り切り、デジタルと物理世界をつなぎます。
+
+## いま取り組んでいること
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 AI Agent</h3>
+<ul>
+<li><b>FuXi（伏羲）</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>Go で書いた社内向け AI エージェントのゲートウェイ兼スケジューラ。操作契約・承認ゲート・Modbus 対応</sub></li>
+<li><b>霊閣</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>MCP で AI エージェントを呼び出し、ツールをつなぐプラットフォーム</sub></li>
+<li><b>Discord ツール</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>ボット型の通知・自動化ツール</sub></li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🦿 ロボット & ハードウェア</h3>
+<ul>
+<li><b>車輪脚型四足ロボット</b> <img src="https://img.shields.io/badge/%E8%A8%AD%E8%A8%88%E4%B8%AD-bb9af7?style=flat-square" alt="設計中"/><br/><sub>CyberGear モーターを使った車輪脚プラットフォーム</sub></li>
+<li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>コード（TypeScript）で基板を設計</sub></li>
+<li><b>GS-Tower</b> <img src="https://img.shields.io/badge/%E8%A8%AD%E8%A8%88%E5%AE%8C%E4%BA%86-7aa2f7?style=flat-square" alt="設計完了"/><br/><sub>自作設計のアルミ ATX ケース</sub></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏭 産業システム統合</h3>
+<ul>
+<li><b>垂直昇降式自動倉庫</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>PLC・ゲートウェイ・現場 HMI からクラウドのバックオフィスまでのソフトウェア一式</sub></li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🎮 ゲーム & 教育</h3>
+<ul>
+<li><b>Unity ゲーム開発</b><br/><sub>モバイル MMORPG を含む 10 年以上のゲーム開発</sub></li>
+<li><b>ShapeMath</b> <img src="https://img.shields.io/badge/%E5%85%AC%E9%96%8B%E4%B8%AD-9ece6a?style=flat-square" alt="公開中"/><br/><sub>子ども向け算数アプリ（Google Play）</sub></li>
+<li><b>Kibo Blocks</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>小学生と Blockly で Kibo-RPC に挑戦</sub></li>
+<li><b>数学の由来ラボ</b> <img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E4%B8%AD-e0af68?style=flat-square" alt="開発中"/><br/><sub>Three.js で作る 3D 数学ゲーム</sub></li>
+<li><b>子ども向け科学アニメ</b> <img src="https://img.shields.io/badge/%E5%88%B6%E4%BD%9C%E4%B8%AD-e0af68?style=flat-square" alt="制作中"/><br/><sub>子ども向けの科学アニメシリーズ</sub></li>
+</ul>
+</td>
+</tr>
+</table>
+
+## 技術スタック
 
 <p align="center">
-  <a href="../README.md">🇹🇼 繁體中文</a> •
-  <a href="README.en.md">🇺🇸 English</a> •
-  <a href="README.ja.md">🇯🇵 日本語</a> •
-  <a href="README.ko.md">🇰🇷 한국어</a> •
-  <a href="README.fr.md">🇫🇷 Français</a> •
-  <a href="README.de.md">🇩🇪 Deutsch</a> •
-  <a href="README.es.md">🇪🇸 Español</a>
+  <img src="https://skillicons.dev/icons?i=cs,unity,go,ts,nodejs,py,swift,java,cpp,arduino,mongodb,redis,gcp,docker,threejs,blender&perline=8" alt="C#, Unity, Go, TypeScript, Node.js, Python, Swift, Java, C++, Arduino, MongoDB, Redis, GCP, Docker, Three.js, Blender"/><br/>
+  <sub>＋ ESP32 · Modbus · PLC · HMI</sub>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=450&lines=CEO+%C3%97+CTO+%C3%97+Unity+Engineer;Systems+Designer;Building+Future+Creative+Studios;Time+Token+%26+XR+Bridge+Creator" alt="Typing SVG" />
+## 過去のプロジェクト
+
+- **TTChain** — 「時間」を価値の単位とするトークンプロトコルの実験（Cosmos SDK）。
+- **XRBridge MVP** — Meta Quest 3 上のリアルタイム描画コラボと遠隔ガイド（Unity XR）。
+
+## 一緒に作りましょう
+
+AI エージェント導入、ハードとソフトの統合、産業現場システム、Unity 開発、技術教育などお気軽にどうぞ。
+
+<p>
+  <a href="https://github.com/tk009999"><img src="https://img.shields.io/badge/GitHub-tk009999-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://linkedin.com/in/tk009999"><img src="https://img.shields.io/badge/LinkedIn-tk009999-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:tk009999@gmail.com"><img src="https://img.shields.io/badge/Email-tk009999%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center">
-  <em>「技術と魂が共に価値を定義するAI時代のクリエイティブスタジオを構築する。」</em>
-</p>
+<div align="center">
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tk009999/tk009999/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tk009999/tk009999/output/snake.svg"/>
+  <img alt="コントリビューションのスネークアニメーション" src="https://raw.githubusercontent.com/tk009999/tk009999/output/snake.svg"/>
+</picture>
 
-## ✨ 3D インタラクティブ展示：時間 × AI × XR
+<img src="https://streak-stats.demolab.com?user=tk009999&theme=tokyonight&hide_border=true" alt="GitHub 連続コントリビューション統計"/>
 
-<p align="center">
-  <a href="https://tk009999.github.io/tk009999/">
-    <img src="../docs/preview.png" width="760" alt="3D インタラクティブ展示：時間 × AI × XR"/>
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" width="100%" alt=""/>
 
-<p align="center">
-  <a href="https://tk009999.github.io/tk009999/"><b>▶ Three.js インタラクティブ展示を開く</b></a><br/>
-  <sub>数万個のパーティクルが 地球・砂時計・TTトークンリング に変形。スクロールでセクション切替、ドラッグで回転</sub>
-</p>
-
----
-
-## 🎯 核心理念
-
-> 💡 **私の信念：**「**時間**はAI時代において最も希少な資源であり、真のクリエイターは、仕事を奪い合う者ではなく、ニーズを定義する者である。」
-
-私は「**人間 × AI × システム**」のリズムあるコラボレーションを組み合わせた未来志向の創作モデルを構築しており、すべての貢献が記録され、共有され、尊重される世界を目指しています。
-
----
-
-## 🪙 TTチェーン（タイムトークンプロトコル）
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ステータス-🔨%20開発中-orange?style=flat-square" alt="TTChain Status"/>
-  <img src="https://img.shields.io/badge/技術-Cosmos%20SDK-blue?style=flat-square" alt="Cosmos SDK"/>
-  <img src="https://img.shields.io/badge/タイプ-時間価値プロトコル-purple?style=flat-square" alt="Time Value Protocol"/>
-</p>
-
-**TTトークンは「残り寿命時間」をベースとした価値交換モデル：**
-
-- ⏳ **生命結合**：各人は生涯固定のTTのみ所有可能、実際の寿命を反映
-- 🧬 **投機防止**：継承不可、投機空間なし、現在の行動価値を強化
-- 🔐 **オープン検証**：Cosmos SDKベースのメインチェーン、行動記録と匿名貢献をサポート
-- 📡 **人間-AIコラボ**：人間-AIの共創貢献チェーン記録をサポート
-
----
-
-## 🧱 XRブリッジ™ コラボレーションシステム
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ステータス-✅%20MVP%20完了-success?style=flat-square" alt="XRBridge Status"/>
-  <img src="https://img.shields.io/badge/プラットフォーム-Meta%20Quest%203-ff69b4?style=flat-square" alt="Meta Quest 3"/>
-  <img src="https://img.shields.io/badge/技術-Unity%20XR%20SDK-00599C?style=flat-square" alt="Unity XR SDK"/>
-</p>
-
-**Meta Quest 3向けに設計されたXRコラボレーションシステム：**
-
-- ✏️ **双方向コラボ**：WebSocket接続によるリアルタイム描画コラボレーション
-- 🧑‍🏫 **リモートガイダンス**：MRモードでのリアルタイム同期教育
-- 📡 **低遅延**：ネイティブMeta XR SDKで構築
-- 🔧 **拡張可能**：将来的にTTコラボレーション検証とタスク指向利益分配をサポート
-
----
-
-## 🔭 プロジェクト進捗
-
-### 🎯 進行中プロジェクト
-
-| プロジェクト | ステータス | 説明 |
-|-------------|-----------|------|
-| **TTチェーンメインチェーン** | 🔨 開発中 | 時間価値プロトコルブロックチェーン |
-| **XRブリッジ™ 2.0** | 🚧 計画中 | マルチユーザーコラボレーションXRシステム |
-| **AIワークフロー統合** | ✅ テスト中 | チームAIコラボレーションツール |
-
-### 🎉 完了済みプロジェクト
-
-| プロジェクト | ステータス | 説明 |
-|-------------|-----------|------|
-| **XRブリッジ™ MVP** | ✅ 完了 | Meta Quest 3コラボレーションシステム |
-| **子供向けプログラミングコース** | ✅ 完了 | Unity/C#教育フレームワーク |
-
----
-
-## 👨‍💻 専門背景
-
-### 🚀 リーダーシップ役割
-- **🏢 CEO・CTO** - キャロットゲームズ株式会社
-- **🎯 コア専門分野** - ゲーム体験設計 | AIシステム統合 | クロスプラットフォームコラボレーションアーキテクチャ
-- **🧑‍🏫 教育経験** - 子供向けプログラミング教育 | チームAIワークフロー導入
-
-
----
-
-## 🛠 技術スタック
-
-### 💻 プログラミング言語
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
-  <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
-</p>
-<p align="center"><sub>C# バックエンド・フロントエンド ｜ C++ 高性能システム ｜ Java エンタープライズアプリ ｜ Python データ解析・機械学習 ｜ Go ブロックチェーン・マイクロサービス ｜ Swift／Objective-C ネイティブiOS ｜ Solidity スマートコントラクト</sub></p>
-
-### 🎮 ゲーム・XR・モバイル開発
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS"/>
-  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/XR-FF6B6B?style=flat-square&logo=oculus&logoColor=white" alt="XR"/>
-</p>
-<p align="center"><sub>Unity 3D/2D ゲーム開発 ｜ シェーダープログラミング・ビジュアルエフェクト ｜ XR/AR/VR アプリケーション開発 ｜ iOS/Swift・Android/Java ネイティブアプリ</sub></p>
-
-### 🌐 Web開発
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-</p>
-<p align="center"><sub>Node.js／TypeScript フルスタック開発</sub></p>
-
-### 🔧 組み込み・産業オートメーション
-<p align="center">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/Modbus-FF6B35?style=flat-square&logo=modbus&logoColor=white" alt="Modbus"/>
-</p>
-<p align="center"><sub>Arduino／IoT 組み込みシステム ｜ Modbus プロトコル・産業オートメーション</sub></p>
-
-### 🗄️ データベース
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/NoSQL-E34F26?style=flat-square&logo=apache&logoColor=white" alt="NoSQL"/>
-</p>
-<p align="center"><sub>MongoDB／SQL／NoSQL データベース設計</sub></p>
-
----
-
-## 🤝 コラボレーション募集
-
-### 💫 提供できること
-- **🎨 プロダクトデザイン** - コンセプトから実装まで完全開発
-- **🧠 技術コンサルティング** - Unity/XR/ブロックチェーン技術相談
-- **🚀 システムアーキテクチャ** - スケーラブルなクロスプラットフォームソリューション
-- **📚 技術教育** - プログラミング教育とチーム研修
-
-### 🎯 パートナー募集
-- **🎨 UI/UXデザイナー** - XRインターフェース設計専門
-- **⚡ ブロックチェーン開発者** - Cosmos SDK経験者優遇
-- **💼 プロダクトマネージャー** - Web3/GameFi背景を持つ
-- **🌍 コミュニティマネージャー** - 技術コミュニティとコンテンツマーケティング
-
----
-
-## 📊 開発統計
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tk009999&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tk009999&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tk009999&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 🏆 実績バッジ
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tk009999&theme=tokyonight&no-frame=true&column=6" alt="Trophy"/>
-</p>
-
----
-
-## 📱 ソーシャルリンク
-
-<p align="center">
-  <a href="mailto:tk009999@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/tk009999">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://linkedin.com/in/tk009999">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <em>💡 未来を築く、一つのコミットずつ。</em>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="wave"/>
-</p>
+</div>
