@@ -23,18 +23,21 @@ Ich bringe Ideen vom Konzept bis zum Produkt und verbinde digitale Systeme mit d
 
 ## Aktuell
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td width="50%" valign="top">
-<h3>🤖 AI Agent</h3>
+<td width="400" valign="top" align="left">
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>Intranet-Gateway und Scheduler für KI-Agenten in Go: Operationsverträge, Freigabeschranken, Modbus</sub></li>
 <li><b>Lingge</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>MCP-Plattform, um KI-Agenten aufzurufen und mit Werkzeugen zu verbinden</sub></li>
 <li><b>Discord-Tools</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>Kleine Bot-Tools für Benachrichtigung und Automatisierung</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
-<h3>🦿 Robotik & Hardware</h3>
+<td width="400" valign="top" align="left">
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>Robotik & Hardware</h3>
 <ul>
 <li><b>Rad-Bein-Vierbeiner</b> <img src="https://img.shields.io/badge/In%20Konstruktion-bb9af7?style=flat-square" alt="In Konstruktion"/><br/><sub>Rad-Bein-Roboterplattform mit CyberGear-Motoren</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>Leiterplatten in Code entwerfen (TypeScript)</sub></li>
@@ -43,14 +46,16 @@ Ich bringe Ideen vom Konzept bis zum Produkt und verbinde digitale Systeme mit d
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>🏭 Industrielle Integration</h3>
+<td width="400" valign="top" align="left">
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>Industrielle Integration</h3>
 <ul>
 <li><b>Vertikal-Liftlager</b> <img src="https://img.shields.io/badge/In%20Entwicklung-e0af68?style=flat-square" alt="In Entwicklung"/><br/><sub>Der komplette Software-Stack: SPS, Gateway, Vor-Ort-HMI und Cloud-Backoffice</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
-<h3>🎮 Spiele & Bildung</h3>
+<td width="400" valign="top" align="left">
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>Spiele & Bildung</h3>
 <ul>
 <li><b>Unity-Spieleentwicklung</b><br/><sub>Über 10 Jahre Spieleentwicklung, darunter ein Mobile-MMORPG</sub></li>
 <li><b>ShapeMath</b> <img src="https://img.shields.io/badge/Auf%20Google%20Play-9ece6a?style=flat-square" alt="Auf Google Play"/><br/><sub>Mathe-App für Kinder (Google Play)</sub></li>
@@ -61,6 +66,7 @@ Ich bringe Ideen vom Konzept bis zum Produkt und verbinde digitale Systeme mit d
 </td>
 </tr>
 </table>
+</div>
 
 ## Tech-Stack
 
@@ -80,7 +86,7 @@ KI-Agenten-Einführung, Hardware-Software-Integration, industrielle Vor-Ort-Syst
 
 <p>
   <a href="https://github.com/tk009999"><img src="https://img.shields.io/badge/GitHub-tk009999-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://linkedin.com/in/tk009999"><img src="https://img.shields.io/badge/LinkedIn-tk009999-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/tk2049/"><img src="https://img.shields.io/badge/LinkedIn-TK2049-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:tk009999@gmail.com"><img src="https://img.shields.io/badge/Email-tk009999%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 

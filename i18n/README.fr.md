@@ -23,18 +23,21 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 
 ## En ce moment
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td width="50%" valign="top">
-<h3>🤖 AI Agent</h3>
+<td width="400" valign="top" align="left">
+<sub>01 · AI AGENT</sub>
+<h3>AI Agent</h3>
 <ul>
 <li><b>FuXi</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Passerelle et ordonnanceur d'agents IA pour intranet, en Go : contrats d'opération, validations, Modbus</sub></li>
 <li><b>Lingge</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Plateforme MCP pour invoquer des agents IA et leur brancher des outils</sub></li>
 <li><b>Outils Discord</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Petits outils de notification et d'automatisation façon bot</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
-<h3>🦿 Robotique & matériel</h3>
+<td width="400" valign="top" align="left">
+<sub>02 · ROBOTICS &amp; HARDWARE</sub>
+<h3>Robotique & matériel</h3>
 <ul>
 <li><b>Quadrupède roues-pattes</b> <img src="https://img.shields.io/badge/En%20conception-bb9af7?style=flat-square" alt="En conception"/><br/><sub>Plateforme roues-pattes basée sur des moteurs CyberGear</sub></li>
 <li><b>tscircuit PCB</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Concevoir des circuits imprimés en code (TypeScript)</sub></li>
@@ -43,14 +46,16 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>🏭 Intégration industrielle</h3>
+<td width="400" valign="top" align="left">
+<sub>03 · INDUSTRIAL INTEGRATION</sub>
+<h3>Intégration industrielle</h3>
 <ul>
 <li><b>Stockage à levée verticale</b> <img src="https://img.shields.io/badge/En%20d%C3%A9veloppement-e0af68?style=flat-square" alt="En développement"/><br/><sub>Toute la pile logicielle : PLC, passerelle, IHM sur site et back-office cloud</sub></li>
 </ul>
 </td>
-<td width="50%" valign="top">
-<h3>🎮 Jeux & éducation</h3>
+<td width="400" valign="top" align="left">
+<sub>04 · GAMES &amp; EDUCATION</sub>
+<h3>Jeux & éducation</h3>
 <ul>
 <li><b>Développement Unity</b><br/><sub>Plus de 10 ans de jeux, dont un MMORPG mobile</sub></li>
 <li><b>ShapeMath</b> <img src="https://img.shields.io/badge/Sur%20Google%20Play-9ece6a?style=flat-square" alt="Sur Google Play"/><br/><sub>Application de maths pour enfants (Google Play)</sub></li>
@@ -61,6 +66,7 @@ J'emmène les idées du concept au produit et je relie les systèmes numériques
 </td>
 </tr>
 </table>
+</div>
 
 ## Stack technique
 
@@ -80,7 +86,7 @@ Adoption d'agents IA, intégration matériel–logiciel, systèmes industriels s
 
 <p>
   <a href="https://github.com/tk009999"><img src="https://img.shields.io/badge/GitHub-tk009999-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://linkedin.com/in/tk009999"><img src="https://img.shields.io/badge/LinkedIn-tk009999-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/tk2049/"><img src="https://img.shields.io/badge/LinkedIn-TK2049-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:tk009999@gmail.com"><img src="https://img.shields.io/badge/Email-tk009999%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
