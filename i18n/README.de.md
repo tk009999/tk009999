@@ -20,45 +20,17 @@
 
 ---
 
-## 🛠 Technologie-Stack
+## ✨ Interaktive 3D-Showcase: Zeit × KI × XR
 
-### 💻 Programmiersprachen
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
-  <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
+  <a href="https://tk009999.github.io/tk009999/">
+    <img src="../docs/preview.png" width="760" alt="Interaktive 3D-Showcase: Zeit × KI × XR"/>
+  </a>
 </p>
 
-### 📱 Mobile Entwicklung
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS"/>
-  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/XR-FF6B6B?style=flat-square&logo=oculus&logoColor=white" alt="XR"/>
-</p>
-
-### 🌐 Web-Entwicklung
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-</p>
-
-### 🔧 Embedded & Industrielle Automatisierung
-<p align="center">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/Modbus-FF6B35?style=flat-square&logo=modbus&logoColor=white" alt="Modbus"/>
-</p>
-
-### 🗄️ Datenbanken
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/NoSQL-E34F26?style=flat-square&logo=apache&logoColor=white" alt="NoSQL"/>
+  <a href="https://tk009999.github.io/tk009999/"><b>▶ Interaktive Three.js-Showcase öffnen</b></a><br/>
+  <sub>Zehntausende Partikel verwandeln sich in Erde · Sanduhr · TT-Token-Ring — scrollen wechselt Abschnitte, ziehen dreht</sub>
 </p>
 
 ---
@@ -105,33 +77,6 @@ Ich baue ein zukunftsorientiertes Kreativmodell auf, das die rhythmische Zusamme
 
 ---
 
-## 👨‍💻 Beruflicher Hintergrund
-
-### 🚀 Führungsrollen
-- **🏢 CEO & CTO** - Carat Games Co., Ltd.
-- **🎯 Kernexpertise** - Spielerfahrungsdesign | KI-Systemintegration | Cross-Platform Kollaborationsarchitektur
-- **🧑‍🏫 Lehrerfahrung** - Kinderprogrammierung | Team-KI-Workflow-Adoption
-
-### 💼 Technische Domänen
-- 🎮 **Unity 3D/2D** Spieleentwicklung
-- ⚡ **C#** Backend & Frontend Entwicklung
-- 🔧 **C++** Hochleistungssystementwicklung
-- ☕ **Java** Enterprise-Anwendungsentwicklung
-- 🐍 **Python** Datenanalyse & Machine Learning
-- 🚀 **Go** Blockchain & Microservice-Architektur
-- 🌐 **Node.js/TypeScript** Full-Stack-Entwicklung
-- 📱 **iOS/Swift** Native iOS-Anwendungsentwicklung
-- 🤖 **Android/Java** Native Android-Entwicklung
-- 🍎 **Objective-C** Traditionelle iOS-Entwicklung
-- 💎 **Solidity** Smart Contract Entwicklung
-- 🎨 **Shader-Programmierung** & Visuelle Effekte
-- 🔧 **Arduino/IoT** Embedded-Systementwicklung
-- 📡 **Modbus-Protokoll** Industrielle Automatisierung
-- 🗄️ **MongoDB/SQL/NoSQL** Datenbankdesign
-- 📱 **XR/AR/VR** Anwendungsentwicklung
-
----
-
 ## 🔭 Projektstatus
 
 ### 🎯 Laufende Projekte
@@ -148,6 +93,64 @@ Ich baue ein zukunftsorientiertes Kreativmodell auf, das die rhythmische Zusamme
 |---------|--------|-------------|
 | **XRBridge™ MVP** | ✅ Abgeschlossen | Meta Quest 3 Kollaborationssystem |
 | **Kinder-Programmierung-Kurs** | ✅ Abgeschlossen | Unity/C# Bildungsframework |
+
+---
+
+## 👨‍💻 Beruflicher Hintergrund
+
+### 🚀 Führungsrollen
+- **🏢 CEO & CTO** - Carat Games Co., Ltd.
+- **🎯 Kernexpertise** - Spielerfahrungsdesign | KI-Systemintegration | Cross-Platform Kollaborationsarchitektur
+- **🧑‍🏫 Lehrerfahrung** - Kinderprogrammierung | Team-KI-Workflow-Adoption
+
+
+---
+
+## 🛠 Technologie-Stack
+
+### 💻 Programmiersprachen
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
+  <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
+</p>
+<p align="center"><sub>C# Backend & Frontend | C++ Hochleistungssysteme | Java Enterprise-Anwendungen | Python Datenanalyse & Machine Learning | Go Blockchain & Microservices | Swift / Objective-C natives iOS | Solidity Smart Contracts</sub></p>
+
+### 🎮 Spiele, XR & Mobile
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS"/>
+  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+  <img src="https://img.shields.io/badge/XR-FF6B6B?style=flat-square&logo=oculus&logoColor=white" alt="XR"/>
+</p>
+<p align="center"><sub>Unity 3D/2D Spieleentwicklung | Shader-Programmierung & visuelle Effekte | XR/AR/VR-Anwendungen | Native iOS/Swift- & Android/Java-Apps</sub></p>
+
+### 🌐 Web-Entwicklung
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+</p>
+<p align="center"><sub>Node.js / TypeScript Full-Stack-Entwicklung</sub></p>
+
+### 🔧 Embedded & Industrielle Automatisierung
+<p align="center">
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/Modbus-FF6B35?style=flat-square&logo=modbus&logoColor=white" alt="Modbus"/>
+</p>
+<p align="center"><sub>Arduino / IoT Embedded-Systeme | Modbus-Protokoll & industrielle Automatisierung</sub></p>
+
+### 🗄️ Datenbanken
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/NoSQL-E34F26?style=flat-square&logo=apache&logoColor=white" alt="NoSQL"/>
+</p>
+<p align="center"><sub>MongoDB / SQL / NoSQL Datenbankdesign</sub></p>
 
 ---
 
@@ -178,7 +181,7 @@ Ich baue ein zukunftsorientiertes Kreativmodell auf, das die rhythmische Zusamme
 </p>
 
 <p align="center">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=tk009999&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=tk009999&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -209,4 +212,8 @@ Ich baue ein zukunftsorientiertes Kreativmodell auf, das die rhythmische Zusamme
 
 <p align="center">
   <em>💡 Die Zukunft aufbauen, ein Commit nach dem anderen.</em>
-</p> 
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="wave"/>
+</p>
